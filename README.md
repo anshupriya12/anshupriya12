@@ -18,7 +18,7 @@
 
 ## 01 · About
 
-I'm a final-year **Integrated M.Tech student in Computer Science Engineering and Artificial Intelligence** at **Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**. I like problems where the input is messy (sensor streams, satellite bands, vendor PDFs) and the goal is a system that works reliably.
+I'm a final-year **Integrated M.Tech student in Computer Science Engineering and Artificial Intelligence** at **Rajiv Gandhi Institute of Petroleum Technology (RGIPT)**. I like problems where the input is messy and the goal is a system that works reliably.
 
 My thesis looks at **chunking strategies for Retrieval-Augmented Generation**: how the way a document is split changes what gets retrieved, and how to improve retrieval quality without paying for it in compute.
 
