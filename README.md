@@ -240,8 +240,6 @@ In a few years, the field went from hand-tuned features to transfer learning, tr
   </tr>
 </table>
 
-<sub>**Also built:** [Ask the Sensors](https://github.com/anshupriya12/ask_the_sensors) (activity QA from wearable sensors) · [SmartDialer](https://github.com/anshupriya12/Smart-dialer) (async, compliance-safe call pacing) · [TariffFloat](https://github.com/anshupriya12/TariffFloat) (palm-oil tariff impact simulator) · [BetterMe](https://github.com/anshupriya12/BetterMe-FrontEnd_Prototype) (React + TypeScript productivity dashboard) · [Virtual Desktop Pet](https://github.com/anshupriya12/Virtual-Desktop-Pet)</sub>
-
 <br />
 
 ## 06 · Tech Stack
