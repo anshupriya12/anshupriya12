@@ -123,41 +123,122 @@ In a few years, the field went from hand-tuned features to transfer learning, tr
 
 ### AI / ML
 
-**[Drip.AI](https://github.com/anshupriya12/Drip-AI)**: AI fashion stylist. Upload an outfit for a critique, score and style persona, or upload one garment to complete the look. · [Demo video](https://www.youtube.com/watch?v=_hY9Hhaz1l8)<br />
-`Python` `Qwen2.5-VL-3B` `CLIP` `MongoDB Atlas` `Streamlit` `Docker`<br />
-<sub>**What I built:** structured outfit critique with a vision-language model (cached by perceptual hash), zero-shot CLIP wardrobe tagging, and a rule-based recommender with colour-compatibility scoring over a product catalogue.</sub>
-
-**[Cervical Cancer Detection](https://github.com/anshupriya12/Cervical_Cancer_Detection)**: classifies Pap-smear cell images into five cervical cell types to support cervical cancer screening.<br />
-`Python` `TensorFlow` `Keras` `ResNet101V2` `OpenCV`<br />
-<sub>**What I built:** a transfer-learning pipeline that fine-tunes an ImageNet-pretrained ResNet101V2 on 128×128 cell images, from class-folder loading and normalisation through training and test-set evaluation.</sub>
-
-**[CropRAG](https://github.com/anshupriya12/CropRAG)**: multimodal RAG that answers land-cover questions using real Sentinel-1/2 satellite patches as evidence.<br />
-`Python` `SEN12MS` `ChromaDB` `LangChain` `Gemini 2.0 Flash` `Streamlit`<br />
-<sub>**What I built:** fused SAR backscatter, optical bands and NDVI/EVI/NDWI into per-patch feature vectors, indexed them with a curated knowledge base in ChromaDB, and added cross-encoder reranking before generation.</sub>
-
-**[Fake News Detection](https://github.com/anshupriya12/Fake_News_Detection)**: NLP classifier that flags news articles as reliable or potentially unreliable.<br />
-`Python` `NLTK` `scikit-learn` `TF-IDF` `Logistic Regression`<br />
-<sub>**What I built:** text cleaning, missing-value handling and stemming, TF-IDF features, a Logistic Regression model and a predictor for new articles.</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshupriya12/Drip-AI">Drip.AI</a></h3>
+      <sub><b>Multimodal AI · Recommendation</b></sub>
+      <p>AI fashion stylist: critiques an outfit photo, or completes a look from a single garment.</p>
+      <ul>
+        <li>Outfit critique, 0–100 score and style persona from <b>Qwen2.5-VL-3B</b>, cached by perceptual hash</li>
+        <li>Zero-shot <b>CLIP</b> tagging of wardrobe items by type, colour and formality</li>
+        <li>Rule-based recommender with colour-compatibility scoring over a MongoDB catalogue</li>
+      </ul>
+      <p><code>Python</code> <code>Qwen2.5-VL</code> <code>CLIP</code> <code>MongoDB</code> <code>Streamlit</code> <code>Docker</code></p>
+      <p><a href="https://github.com/anshupriya12/Drip-AI"><img alt="Code" src="https://img.shields.io/badge/Code-161b22?style=flat-square&logo=github&logoColor=22D3EE" /></a> <a href="https://www.youtube.com/watch?v=_hY9Hhaz1l8"><img alt="Demo video" src="https://img.shields.io/badge/Demo%20video-161b22?style=flat-square&logo=youtube&logoColor=22D3EE" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshupriya12/Cervical_Cancer_Detection">Cervical Cancer Detection</a></h3>
+      <sub><b>Deep Learning · Medical Imaging</b></sub>
+      <p>Classifies Pap-smear cell images into five cervical cell types to support screening.</p>
+      <ul>
+        <li>Transfer learning with an ImageNet-pretrained <b>ResNet101V2</b></li>
+        <li>Preprocessing pipeline: 128×128 resizing, normalisation, class-folder loading</li>
+        <li>Training and evaluation on a held-out test set</li>
+      </ul>
+      <p><code>Python</code> <code>TensorFlow</code> <code>Keras</code> <code>OpenCV</code></p>
+      <p><a href="https://github.com/anshupriya12/Cervical_Cancer_Detection"><img alt="Code" src="https://img.shields.io/badge/Code-161b22?style=flat-square&logo=github&logoColor=22D3EE" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshupriya12/CropRAG">CropRAG</a></h3>
+      <sub><b>RAG · Remote Sensing</b></sub>
+      <p>Multimodal RAG that answers land-cover questions using Sentinel-1/2 satellite patches as evidence.</p>
+      <ul>
+        <li>Fused SAR backscatter, optical bands and NDVI/EVI/NDWI into per-patch vectors</li>
+        <li>Indexed patches with a curated knowledge base in <b>ChromaDB</b></li>
+        <li>Cross-encoder reranking before <b>Gemini</b> generation, served in Streamlit</li>
+      </ul>
+      <p><code>Python</code> <code>LangChain</code> <code>ChromaDB</code> <code>Gemini</code> <code>Streamlit</code></p>
+      <p><a href="https://github.com/anshupriya12/CropRAG"><img alt="Code" src="https://img.shields.io/badge/Code-161b22?style=flat-square&logo=github&logoColor=22D3EE" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshupriya12/Fake_News_Detection">Fake News Detection</a></h3>
+      <sub><b>NLP · Text Classification</b></sub>
+      <p>Flags news articles as reliable or potentially unreliable.</p>
+      <ul>
+        <li>Text cleaning, missing-value handling and stemming with NLTK</li>
+        <li><b>TF-IDF</b> features with a <b>Logistic Regression</b> classifier</li>
+        <li>Predictor for classifying new articles</li>
+      </ul>
+      <p><code>Python</code> <code>NLTK</code> <code>scikit-learn</code></p>
+      <p><a href="https://github.com/anshupriya12/Fake_News_Detection"><img alt="Code" src="https://img.shields.io/badge/Code-161b22?style=flat-square&logo=github&logoColor=22D3EE" /></a></p>
+    </td>
+  </tr>
+</table>
 
 ### Full-Stack
 
-**[AI-Powered RFP Management System](https://github.com/anshupriya12/RFP-Management_System)**: automates procurement RFPs, from emailing vendors and ingesting replies to extracting and checking proposal facts with AI.<br />
-`React` `Tailwind CSS` `Node.js` `Express` `PostgreSQL` `Redis · BullMQ` `Gemini` `Docker`<br />
-<sub>**What I built:** IMAP ingestion that matches replies to invitations, queue-based workers, and a Gemini extraction step where every value must cite a page and an exact quote, which code then verifies (verified / quote not found / inconsistent), plus role-based access.</sub>
-
-**[Elites Hub](https://github.com/anshupriya12/Elites_Hub)**: property-rental platform with listings, reviews, maps and test-mode payments. · [Live demo](https://elites-hub-f6nu.onrender.com/)<br />
-`Node.js` `Express` `EJS` `MongoDB Atlas` `Passport.js` `Razorpay` `Cloudinary` `Mapbox`<br />
-<sub>**What I built:** local and Google OAuth sign-in, owner-enforced CRUD with Joi validation, Razorpay bookings with server-side signature verification, and automated tests for auth, booking and payments.</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshupriya12/RFP-Management_System">AI-Powered RFP Management</a></h3>
+      <sub><b>Full-Stack · LLM Extraction</b></sub>
+      <p>Automates procurement RFPs, from emailing vendors to extracting and checking proposal facts.</p>
+      <ul>
+        <li>IMAP ingestion that matches vendor replies to their invitations</li>
+        <li>Queue-based workers on <b>Redis + BullMQ</b> over PostgreSQL</li>
+        <li><b>Gemini</b> extraction where every value must cite a page and an exact quote, which code then verifies</li>
+      </ul>
+      <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>PostgreSQL</code> <code>Redis</code> <code>Docker</code></p>
+      <p><a href="https://github.com/anshupriya12/RFP-Management_System"><img alt="Code" src="https://img.shields.io/badge/Code-161b22?style=flat-square&logo=github&logoColor=22D3EE" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshupriya12/Elites_Hub">Elites Hub</a></h3>
+      <sub><b>Full-Stack · Web Platform</b></sub>
+      <p>Property-rental platform with listings, reviews, maps and test-mode payments.</p>
+      <ul>
+        <li>Local and Google OAuth sign-in with <b>Passport.js</b></li>
+        <li>Owner-enforced CRUD with Joi validation and Cloudinary uploads</li>
+        <li><b>Razorpay</b> bookings with server-side signature verification and automated tests</li>
+      </ul>
+      <p><code>Node.js</code> <code>Express</code> <code>EJS</code> <code>MongoDB</code> <code>Razorpay</code></p>
+      <p><a href="https://github.com/anshupriya12/Elites_Hub"><img alt="Code" src="https://img.shields.io/badge/Code-161b22?style=flat-square&logo=github&logoColor=22D3EE" /></a> <a href="https://elites-hub-f6nu.onrender.com/"><img alt="Live demo" src="https://img.shields.io/badge/Live%20demo-161b22?style=flat-square&logo=render&logoColor=22D3EE" /></a></p>
+    </td>
+  </tr>
+</table>
 
 ### Application Development
 
-**[Expiry Buddy](https://github.com/anshupriya12/ExpiryBuddy)**: offline-first Android app that tracks use-by dates for food, medicine and cosmetics and reminds you in time.<br />
-`Kotlin` `Jetpack Compose` `Material 3` `Room` `WorkManager`<br />
-<sub>**What I built:** use-by dates calculated from the opening date plus shelf life, per-item reminder schedules with WorkManager, and a Room database with migration tests. No account, no backend.</sub>
-
-**[Squeeze](https://github.com/anshupriya12/compress-with-squeeze)**: compress images and PDFs from the Windows right-click menu, fully offline.<br />
-`Python` `Pillow` `Ghostscript` `PyInstaller` `PowerShell`<br />
-<sub>**What I built:** a search for the JPEG quality that hits a target file size, with downscaling as a fallback, and a guard that never replaces a file unless the result is actually smaller.</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshupriya12/ExpiryBuddy">Expiry Buddy</a></h3>
+      <sub><b>Android · Offline-first</b></sub>
+      <p>Tracks use-by dates for food, medicine and cosmetics and reminds you in time.</p>
+      <ul>
+        <li>Use-by dates calculated from the opening date plus shelf life</li>
+        <li>Per-item reminder schedules with <b>WorkManager</b></li>
+        <li><b>Room</b> database with migration tests; no account, no backend</li>
+      </ul>
+      <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Material 3</code> <code>Room</code></p>
+      <p><a href="https://github.com/anshupriya12/ExpiryBuddy"><img alt="Code" src="https://img.shields.io/badge/Code-161b22?style=flat-square&logo=github&logoColor=22D3EE" /></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshupriya12/compress-with-squeeze">Squeeze</a></h3>
+      <sub><b>Windows Utility · Offline</b></sub>
+      <p>Compresses images and PDFs straight from the Windows right-click menu.</p>
+      <ul>
+        <li>Searches for the JPEG quality that hits a target file size</li>
+        <li>Falls back to downscaling; PDFs via Ghostscript</li>
+        <li>Never replaces a file unless the result is actually smaller</li>
+      </ul>
+      <p><code>Python</code> <code>Pillow</code> <code>Ghostscript</code> <code>PyInstaller</code></p>
+      <p><a href="https://github.com/anshupriya12/compress-with-squeeze"><img alt="Code" src="https://img.shields.io/badge/Code-161b22?style=flat-square&logo=github&logoColor=22D3EE" /></a></p>
+    </td>
+  </tr>
+</table>
 
 <sub>**Also built:** [Ask the Sensors](https://github.com/anshupriya12/ask_the_sensors) (activity QA from wearable sensors) · [SmartDialer](https://github.com/anshupriya12/Smart-dialer) (async, compliance-safe call pacing) · [TariffFloat](https://github.com/anshupriya12/TariffFloat) (palm-oil tariff impact simulator) · [BetterMe](https://github.com/anshupriya12/BetterMe-FrontEnd_Prototype) (React + TypeScript productivity dashboard) · [Virtual Desktop Pet](https://github.com/anshupriya12/Virtual-Desktop-Pet)</sub>
 
